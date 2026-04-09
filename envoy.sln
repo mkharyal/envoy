@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeAPI", "CoffeeAPI\CoffeeAPI.csproj", "{B9B8B670-4EE5-AA65-421F-40C206DB62D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TeaAPI", "TeaAPI\TeaAPI.csproj", "{ED8EB5B6-DA4F-455E-136B-5C1158A6206B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9B8B670-4EE5-AA65-421F-40C206DB62D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9B8B670-4EE5-AA65-421F-40C206DB62D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9B8B670-4EE5-AA65-421F-40C206DB62D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9B8B670-4EE5-AA65-421F-40C206DB62D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED8EB5B6-DA4F-455E-136B-5C1158A6206B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED8EB5B6-DA4F-455E-136B-5C1158A6206B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED8EB5B6-DA4F-455E-136B-5C1158A6206B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED8EB5B6-DA4F-455E-136B-5C1158A6206B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {509336DA-4FD4-40DD-BD12-88442877FF9E}
+	EndGlobalSection
+EndGlobal
